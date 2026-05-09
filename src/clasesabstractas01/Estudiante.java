@@ -5,7 +5,7 @@
 package clasesabstractas01;
 
 /**
- *
+ *pobando si se sube este cambio
  * @author maite
  */
 public class Estudiante extends PersonaUniversitaria implements AccesoCampusVirtual {
